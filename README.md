@@ -34,7 +34,7 @@ I'm a **B.Tech CSE student** at Lovely Professional University who lives in the 
 
 I architect production-grade AWS pipelines with **Terraform**, **Kubernetes**, and **Jenkins**. I believe infrastructure should be as clean and testable as code.
 
-> 🌱 Currently exploring: Generative AI, RAG & AI Agents · Kubernetes internals · Advanced AWS
+> 🌱 Currently exploring: System Design · Generative AI, RAG & AI Agents · Kubernetes internals · Advanced AWS
 >
 > 🎯 2026 Goals: **AWS SAA ✅ · AZ-104 ✅ · AWS CCP ✅ · More Open Source**
 >
